@@ -1,10 +1,27 @@
+<div align="center">
+
+<img src="icon-source.png" width="96" alt="Quick Finder logo">
+
 # Quick Finder
 
-<img src="icon-48.png" width="48" alt="Quick Finder icon">
+**Spotlight-style search for Windows: folders, files, apps and settings.**
 
-A small Spotlight-style search box for Windows. Press a shortcut, type a few letters, and open a folder, file, app or Windows setting.
+![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
+![C#](https://img.shields.io/badge/C%23-.NET%20Framework%204-7C3AED)
+![Size](https://img.shields.io/badge/app%20size-390%20KB-22C55E)
+![No dependencies](https://img.shields.io/badge/installs-none-F59E0B)
 
-It's one `.exe` with nothing to install, because it uses the .NET Framework that comes with Windows.
+[Get started](#get-started) · [Features](#features) · [Shortcuts](#shortcuts) · [Settings](#settings)
+
+<img src="docs/hero.png" width="860" alt="Quick Finder window">
+
+</div>
+
+Press **Ctrl + Space**, type a few letters, and press **Enter**. Quick Finder predicts what you're typing and forgives small spelling mistakes.
+
+| Apps, folders and files | Windows settings |
+|:---:|:---:|
+| <img src="docs/apps-and-files.png" alt="Apps, folders and files"> | <img src="docs/settings.png" alt="Windows settings"> |
 
 ## Get started
 
@@ -43,6 +60,18 @@ Quick Finder starts with Windows by default. You can turn that off in the tray m
 
 Settings are in `%USERPROFILE%\.quickfinder\config.ini` (tray icon › **Edit settings…**). You can change the shortcut, theme, search folders, excluded folders and favourites.
 
+## More small Windows apps
+
+- [Linguix](https://github.com/MohAsef-Qayumi/linguix): translator and English-learning helper
+- [Glass Notes](https://github.com/MohAsef-Qayumi/glass-notes): sticky notes and daily goals
+- [Pulse](https://github.com/MohAsef-Qayumi/pulse): system monitor
+
 ---
 
-Designed & developed by Mohammad Asef
+<div align="center">
+
+Designed & developed by **[Mohammad Asef](https://github.com/MohAsef-Qayumi)**
+
+<sub>Screenshots use sample content.</sub>
+
+</div>
