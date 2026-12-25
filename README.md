@@ -10,6 +10,7 @@
 ![C#](https://img.shields.io/badge/C%23-.NET%20Framework%204-7C3AED)
 ![Size](https://img.shields.io/badge/app%20size-390%20KB-22C55E)
 ![No dependencies](https://img.shields.io/badge/installs-none-F59E0B)
+[![MIT license](https://img.shields.io/badge/license-MIT-2563EB)](LICENSE)
 
 [Get started](#get-started) · [Features](#features) · [Shortcuts](#shortcuts) · [Settings](#settings)
 
@@ -59,6 +60,16 @@ Quick Finder starts with Windows by default. You can turn that off in the tray m
 ## Settings
 
 Settings are in `%USERPROFILE%\.quickfinder\config.ini` (tray icon › **Edit settings…**). You can change the shortcut, theme, search folders, excluded folders and favourites.
+
+## Privacy
+
+Quick Finder searches on your PC and makes no network connections of its own.
+
+## Contributing and license
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to build, report a bug or send a change. Published builds are on the [Releases](https://github.com/MohAsef-Qayumi/quick-finder/releases) page.
+
+[MIT](LICENSE)
 
 ## More small Windows apps
 

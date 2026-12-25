@@ -1,0 +1,30 @@
+# Push a tag such as v1.0.0 to build the app and publish a release.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        shell: powershell
+        run: |
+          .\build.bat
+          if (-not (Test-Path .\QuickFinder.exe)) { throw 'Build failed' }
+      - name: Package and publish
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $zip = "quick-finder-$env:GITHUB_REF_NAME.zip"
+          Compress-Archive -Path QuickFinder.exe, LICENSE, README.md -DestinationPath $zip
+          "$((Get-FileHash $zip -Algorithm SHA256).Hash.ToLower())  $zip" | Out-File "$zip.sha256" -Encoding ascii
+          gh release create $env:GITHUB_REF_NAME $zip "$zip.sha256" --title "Quick Finder $env:GITHUB_REF_NAME" --generate-notes
+          if ($LASTEXITCODE -ne 0) { throw 'Release failed' }
